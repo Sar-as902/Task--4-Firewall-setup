@@ -1,0 +1,45 @@
+
+
+
+Task 4- Set up and Use a Firewall on Windows.
+
+Step 1:Open the Windows Firewall.
+Step 2:See the Current rules.
+Step 3: Make the rule to block Port 23 (Telnet).
+Step 4: Test the new rule.
+Step 5:Go back to the new rule and delete it.
+Step 6: Make a document in Notepad.
+
+Interview Questions:
+
+1. What is a firewall?
+Ans.: A firewall is a security system that monitors and controls incoming and outgoing network traffic based on predefined rules.
+
+2. Difference between a stateful and a stateless firewall?
+
+Ans.: Stateful Firewall: Tracks active connections and makes decisions based on connection state.
+Stateless Firewall: Filters packets individually without tracking connection history.
+
+3. What are inbound and outbound rules?
+
+Ans.: Inbound Rules: Control traffic entering a device or network.
+Outbound Rules: Control traffic leaving a device or network.
+
+4. How does UFW simplify firewall management?
+Ans.: UFW (Uncomplicated Firewall) provides simple commands to configure firewall rules, making firewall management easier on Linux systems.
+
+5. Why block port 23 (Telnet)?
+Ans.: Port 23 uses Telnet, which sends data, including passwords, in plain text, making it insecure.
+
+6. What are common firewall mistakes?
+
+Ans.: Allowing unnecessary ports
+Using weak or incorrect rules
+Not updating firewall configurations
+Ignoring outbound traffic filtering
+
+7. How does a firewall improve network security?
+Ans.: A firewall blocks unauthorised access, filters malicious traffic, and helps protect systems from cyberattacks.
+
+8. What is NAT in firewalls?
+Ans.: NAT (Network Address Translation) translates private IP addresses into public IP addresses, allowing multiple devices to share one public IP and improving security.
